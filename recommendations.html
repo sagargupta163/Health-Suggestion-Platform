@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recommendations - Health Suggestion</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="logo">H</div><div><h1>Health Suggestion</h1><p>Suggestions</p></div></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="symptoms.html">Symptoms</a>
+        <a class="active" href="recommendations.html">Recommendations</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="profile.html">Profile</a>
+        <a href="insights.html">Insights</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="kicker">Wellness Suggestions</p>
+          <h2>General recommendations</h2>
+        </div>
+        <button class="btn-alt" data-theme-toggle>Toggle theme</button>
+      </header>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div><h3>Suggested actions</h3><p>Simple health guidance based on your entries</p></div>
+        </div>
+        <div id="recommendationGrid" class="quick-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/recommendations.js"></script>
+</body>
+</html>

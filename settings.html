@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings - Health Suggestion</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="logo">H</div><div><h1>Health Suggestion</h1><p>Settings</p></div></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="symptoms.html">Symptoms</a>
+        <a href="recommendations.html">Recommendations</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="profile.html">Profile</a>
+        <a href="insights.html">Insights</a>
+        <a class="active" href="settings.html">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="kicker">Administration</p>
+          <h2>System settings</h2>
+        </div>
+        <button class="btn-alt" data-theme-toggle>Toggle theme</button>
+      </header>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div><h3>Preferences</h3><p>Manage app behavior</p></div>
+        </div>
+        <div class="item"><div><h4>Theme</h4><p>Switch between light and dark appearance</p></div><button class="btn-alt" data-theme-toggle>Toggle</button></div>
+        <div class="item"><div><h4>Save data</h4><p>Data is stored locally in browser storage</p></div><span class="tag">Enabled</span></div>
+        <div class="item"><div><h4>Medical disclaimer</h4><p>This app provides general suggestions, not diagnosis</p></div><span class="tag">Shown</span></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

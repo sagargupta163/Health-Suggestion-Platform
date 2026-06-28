@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Symptoms - Health Suggestion</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="logo">H</div><div><h1>Health Suggestion</h1><p>Symptoms</p></div></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a class="active" href="symptoms.html">Symptoms</a>
+        <a href="recommendations.html">Recommendations</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="profile.html">Profile</a>
+        <a href="insights.html">Insights</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="kicker">Symptom Tracker</p>
+          <h2>Log your symptoms</h2>
+        </div>
+        <button class="btn-alt" data-theme-toggle>Toggle theme</button>
+      </header>
+
+      <section class="content-grid">
+        <div class="panel">
+          <div class="panel-head">
+            <div><h3>Add symptom</h3><p>Keep entries short and clear</p></div>
+          </div>
+          <form id="symptomForm" class="form-grid">
+            <div class="field">
+              <label>Title</label>
+              <input class="input" name="title" placeholder="e.g. Mild headache" required />
+            </div>
+            <div class="field">
+              <label>Severity</label>
+              <select class="select" name="severity">
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label>Notes</label>
+              <textarea class="textarea" name="note" placeholder="When did it start? Any triggers?" required></textarea>
+            </div>
+            <button class="btn full" type="submit">Save symptom</button>
+          </form>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div><h3>Saved symptoms</h3><p>Manage recorded entries</p></div>
+          </div>
+          <div id="symptomList" class="list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/symptoms.js"></script>
+</body>
+</html>

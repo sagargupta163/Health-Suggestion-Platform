@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appointments - Health Suggestion</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="logo">H</div><div><h1>Health Suggestion</h1><p>Appointments</p></div></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="symptoms.html">Symptoms</a>
+        <a href="recommendations.html">Recommendations</a>
+        <a class="active" href="appointments.html">Appointments</a>
+        <a href="profile.html">Profile</a>
+        <a href="insights.html">Insights</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="kicker">Appointments</p>
+          <h2>Doctor visits</h2>
+        </div>
+        <button class="btn-alt" data-theme-toggle>Toggle theme</button>
+      </header>
+
+      <section class="content-grid">
+        <div class="panel">
+          <div class="panel-head">
+            <div><h3>Book appointment</h3><p>Add a new visit</p></div>
+          </div>
+          <form id="apptForm" class="form-grid">
+            <div class="field">
+              <label>Doctor</label>
+              <input class="input" name="doctor" placeholder="Doctor name" required />
+            </div>
+            <div class="field">
+              <label>Specialty</label>
+              <input class="input" name="specialty" placeholder="Specialty" required />
+            </div>
+            <div class="field full">
+              <label>Time</label>
+              <input class="input" name="time" placeholder="e.g. Monday, 11:00 AM" required />
+            </div>
+            <button class="btn full" type="submit">Save appointment</button>
+          </form>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div><h3>Upcoming appointments</h3><p>Saved visits</p></div>
+          </div>
+          <div id="apptList" class="list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/appointments.js"></script>
+</body>
+</html>

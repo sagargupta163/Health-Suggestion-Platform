@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile - Health Suggestion</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="logo">H</div><div><h1>Health Suggestion</h1><p>Profile</p></div></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="symptoms.html">Symptoms</a>
+        <a href="recommendations.html">Recommendations</a>
+        <a href="appointments.html">Appointments</a>
+        <a class="active" href="profile.html">Profile</a>
+        <a href="insights.html">Insights</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="kicker">Patient Profile</p>
+          <h2>Your details</h2>
+        </div>
+        <button class="btn-alt" data-theme-toggle>Toggle theme</button>
+      </header>
+
+      <section class="panel">
+        <form id="profileForm" class="form-grid">
+          <div class="field">
+            <label>Name</label>
+            <input class="input" id="patientName" name="name" placeholder="Full name" />
+          </div>
+          <div class="field">
+            <label>Age</label>
+            <input class="input" name="age" placeholder="Age" />
+          </div>
+          <div class="field">
+            <label>Blood Group</label>
+            <input class="input" name="blood" placeholder="A+, B-, O+" />
+          </div>
+          <div class="field">
+            <label>Condition Notes</label>
+            <input class="input" name="condition" placeholder="Any known conditions" />
+          </div>
+          <button class="btn full" type="submit">Save profile</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
